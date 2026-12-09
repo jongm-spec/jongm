@@ -3,123 +3,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jongshir Mar | IT Support</title>
-<meta name="description" content="Jongshir Mar: IT graduate from Bob Jones University with two years of help desk experience, focused on IT support and identity & access management.">
+<title>Jong Mar | IT Support &amp; IAM in Greenville, SC</title>
+<meta name="description" content="Jong Mar: BJU IT grad, two years on the university help desk, looking for IT support and identity & access management roles in Greenville, SC.">
 <style>
   :root {
-    --ink: #1a1f2b;
-    --muted: #5a6273;
-    --line: #e3e6ec;
-    --bg: #fafbfc;
-    --card: #ffffff;
-    --accent: #1f5f8b;
-    --accent-soft: #e8f1f8;
+    --paper: #f5f0e6;
+    --ink: #22201c;
+    --soft: #6b655b;
+    --rule: #ddd4c4;
+    --teal: #1d7a71;
+    --hi: #ffdc5e;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    background: var(--paper);
     color: var(--ink);
-    background: var(--bg);
-    line-height: 1.65;
-    font-size: 17px;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-size: 19px;
+    line-height: 1.6;
   }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 64px 0 44px; border-bottom: 1px solid var(--line); background: var(--card); }
-  .intro { display: flex; gap: 32px; align-items: center; }
-  .photo {
-    width: 150px; height: 150px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
-    border: 4px solid var(--card); box-shadow: 0 2px 12px rgba(26,31,43,.15);
-  }
-  h1 { font-size: 42px; line-height: 1.15; letter-spacing: -0.02em; }
-  .subtitle { font-size: 18px; color: var(--accent); font-weight: 600; margin-top: 6px; }
-  .story { font-size: 18px; color: #3a4150; margin-top: 28px; }
-  .links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none;
-    font-weight: 600; font-size: 15px; border: 1px solid var(--line); color: var(--ink); background: var(--card);
-  }
-  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .btn:hover { border-color: var(--accent); }
-  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
-  section:last-of-type { border-bottom: none; }
-  h2 { font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 20px; }
-  h3 { font-size: 21px; margin-bottom: 4px; }
-  .meta { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
-  .feature {
-    background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent);
-    border-radius: 10px; padding: 28px;
-  }
-  .feature p { margin-bottom: 20px; }
-  ul.plain { margin: 10px 0 0 20px; }
-  ul.plain li { margin-bottom: 6px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tag { background: var(--accent-soft); color: var(--accent); padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 500; }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
-  .card h3 { font-size: 17px; }
-  .card .meta { margin-bottom: 0; font-size: 14px; }
-  .small-project { margin-top: 28px; color: #3a4150; }
-  footer { padding: 40px 0 60px; color: var(--muted); font-size: 15px; }
-  footer a { color: var(--accent); }
-  @media (max-width: 680px) {
-    .intro { flex-direction: column; align-items: flex-start; gap: 20px; }
-    .photo { width: 120px; height: 120px; }
-    h1 { font-size: 34px; }
-    header { padding-top: 40px; }
-    .grid { grid-template-columns: 1fr; }
+  .page { max-width: 680px; margin: 0 auto; padding: 28px 22px 80px; }
+  a { color: var(--teal); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  mark { background: linear-gradient(transparent 58%, var(--hi) 58%); color: inherit; padding: 0 2px; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; }
+
+  nav { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  nav .name { font-weight: 700; color: var(--ink); text-decoration: none; }
+  nav .links a { margin-left: 14px; }
+  nav .links a:first-child { margin-left: 0; }
+
+  .hello { display: flex; align-items: center; gap: 22px; margin: 64px 0 18px; }
+  .hello img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  h1 { font-size: 46px; line-height: 1.1; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+
+  h2 { font-size: 27px; line-height: 1.25; margin: 64px 0 14px; font-weight: 700; }
+  p { margin: 0 0 18px; }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 26px 0 10px; }
+  .stat { border-top: 3px solid var(--ink); padding-top: 10px; }
+  .stat b { display: block; font-size: 44px; line-height: 1; margin-bottom: 6px; }
+  .stat span { font-size: 16px; line-height: 1.4; display: block; color: var(--soft); }
+  .note { font-size: 16px; color: var(--soft); font-style: italic; margin-bottom: 26px; }
+
+  .shots { display: grid; grid-template-columns: 1fr 1.45fr; grid-template-rows: auto auto; gap: 18px; margin: 30px 0 14px; }
+  .shots figure { margin: 0; }
+  .shots .tall { grid-row: span 2; }
+  .shots a { display: block; background: #fff; padding: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.18); transition: transform .2s; }
+  .shots .tall a { transform: rotate(-1.5deg); }
+  .shots figure:nth-child(2) a { transform: rotate(1deg); }
+  .shots figure:nth-child(3) a { transform: rotate(-0.6deg); }
+  .shots a:hover { transform: rotate(0) scale(1.02); }
+  .shots img { display: block; width: 100%; height: auto; }
+  .shots figcaption { font-size: 15px; color: var(--soft); margin-top: 8px; }
+
+  .cta { display: inline-block; margin-top: 8px; font-weight: 700; }
+
+  ul { padding-left: 22px; margin: 0 0 18px; }
+  li { margin-bottom: 8px; }
+
+  .now { border: 2px dashed var(--rule); padding: 18px 22px 6px; border-radius: 4px; margin-top: 14px; }
+  .now .mono { color: var(--soft); display: block; margin-bottom: 8px; }
+
+  footer { margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 17px; }
+  footer .mono { color: var(--soft); display: block; margin-top: 12px; }
+
+  @media (max-width: 600px) {
+    body { font-size: 18px; }
+    .hello { margin-top: 44px; gap: 16px; }
+    .hello img { width: 72px; height: 72px; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 24px; margin-top: 52px; }
+    .stats { grid-template-columns: 1fr; gap: 18px; }
+    .stat b { font-size: 38px; }
+    .shots { grid-template-columns: 1fr; }
+    .shots .tall { grid-row: auto; max-width: 300px; }
+    nav .links a { margin-left: 10px; }
   }
   @media print {
     body { background: #fff; font-size: 12pt; }
-    .links, .btn { display: none; }
-    section { padding: 20px 0; }
+    .shots a { box-shadow: none; transform: none !important; }
   }
 </style>
 </head>
 <body>
+<div class="page">
 
-<header>
-  <div class="wrap">
-    <div class="intro">
-      <img class="photo" src="photo.jpg" alt="Jongshir Mar">
-      <div>
-        <h1>Jongshir Mar</h1>
-        <p class="subtitle">IT graduate from Bob Jones University with a B.S. in Information Technology</p>
-      </div>
-    </div>
-    <p class="story">I like being the person people call when something stops working. For two years as an IT Support Technician at Bob Jones University, I enjoyed talking with people and solving their technology problems. I also noticed that the same issues kept coming back because people hadn't been shown what to watch for. That's why I built a phishing awareness training program for students. I don't just want to fix problems; I want to help people stop running into them.</p>
-    <div class="links">
-      <a class="btn primary" href="manual.pdf" target="_blank" rel="noopener">See my Phishing Awareness Manual</a>
-      <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a class="btn" href="https://www.linkedin.com/in/jongshirmar" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="mailto:jongshirmar1234@gmail.com">Email me</a>
-    </div>
+  <nav>
+    <a class="name" href="./">Jong Mar</a>
+    <span class="links">
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://www.linkedin.com/in/jongshirmar" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:jongshirmar1234@gmail.com">Email</a>
+    </span>
+  </nav>
+
+  <div class="hello">
+    <img src="photo.jpg" alt="Photo of Jong Mar">
+    <h1>Hey, I'm Jong.</h1>
   </div>
-</header>
 
-<main class="wrap">
+  <p>I just finished my IT degree at Bob Jones University in Greenville, SC. For two years I worked at BJU's IT Support Center, which mostly meant Canvas logins, Microsoft 365 problems, locked accounts, and a lot of "it was working yesterday."</p>
 
-  <section id="about">
-    <h2>About me</h2>
-    <p>I'm looking for roles in IT support and identity &amp; access management, where good security depends on clear processes and on users who know what to look for. I'm based in Greenville, South Carolina.</p>
-  </section>
+  <p>Now I'm looking for my first full-time job in <mark>IT support or identity &amp; access management</mark>. Account access problems were some of the most common tickets I handled, and that's a big part of why IAM interests me.</p>
 
-  <section id="featured">
-    <h2>Featured project</h2>
-    <div class="feature">
-      <h3>Phishing Awareness Training Manual</h3>
-      <p class="meta">2026 · 42 pages</p>
-      <p>Phishing works because it fools people, not computers. So I built a training program to help BJU students spot it. I interviewed the university's Chief Operations &amp; Technology Officer and one of our IT client services specialists, surveyed students, and looked at a real phishing attack that had hit our campus the year before. The result is a 42-page manual with learning objectives, a 40-minute training session, a "Phishing or Legit?" exercise, handouts, slides, and clear steps for what to do if you've already clicked.</p>
-      <a class="btn primary" href="manual.pdf" target="_blank" rel="noopener">Read the manual</a>
-    </div>
-  </section>
+  <h2>The project I'm proudest of</h2>
 
-</main>
+  <p>A while back, someone sent BJU students an email pretending to be from the university and asking for their email address and date of birth. A lot of students filled it out, a lot of them ended up at our help desk, and the university had to send a warning to everyone and tell people to change their passwords.</p>
 
-<footer>
-  <div class="wrap">
-    <p>Open to IT support and IAM roles in the Greenville area. <a href="mailto:jongshirmar1234@gmail.com">Email me</a> or connect on <a href="https://www.linkedin.com/in/jongshirmar" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  <p>I wanted to know whether students would catch the next one, so I surveyed 20 of them:</p>
+
+  <div class="stats">
+    <div class="stat"><b>85%</b><span>knew what phishing was</span></div>
+    <div class="stat"><b>30%</b><span>knew what to do after clicking a bad link</span></div>
+    <div class="stat"><b>90%</b><span>said they'd sit through a short training</span></div>
   </div>
-</footer>
+  <p class="note">Small sample, but the gap between the first two numbers is why I kept going.</p>
 
+  <p>I interviewed BJU's Chief Operations &amp; Technology Officer and one of our IT client services specialists to hear how phishing actually hits campus. Then I built a 40-minute training session around what I found: five warning signs, a "Phishing or Legit?" quiz round, a handout, slides, and a short list of what to do if you've already clicked. The full write-up came out to 42 pages.</p>
+
+  <div class="shots">
+    <figure class="tall">
+      <a href="manual.pdf" target="_blank" rel="noopener"><img src="shots/cover.jpg" alt="Cover of the phishing training manual" loading="lazy"></a>
+      <figcaption>The manual</figcaption>
+    </figure>
+    <figure>
+      <a href="manual.pdf" target="_blank" rel="noopener"><img src="shots/handout.jpg" alt="The 5 Warning Signs of Phishing handout" loading="lazy"></a>
+      <figcaption>The warning-signs handout</figcaption>
+    </figure>
+    <figure>
+      <a href="manual.pdf" target="_blank" rel="noopener"><img src="shots/slide.jpg" alt="Opening slide of the training session" loading="lazy"></a>
+      <figcaption>Opening slide</figcaption>
+    </figure>
+  </div>
+
+  <a class="cta" href="manual.pdf" target="_blank" rel="noopener">Read the full manual (PDF) &rarr;</a>
+
+  <h2>What I did at the help desk</h2>
+  <ul>
+    <li>Fixed login, Canvas, Microsoft 365, hardware, and software issues for students, faculty, and staff</li>
+    <li>Got locked-out users back into their accounts and university systems</li>
+    <li>Wrote up fixes in our TDX ticketing system so the next tech didn't have to start from scratch</li>
+    <li>Helped train and onboard new technicians</li>
+    <li>Got pretty good at explaining things to people who just want their laptop to work</li>
+  </ul>
+  <p>Stuff I've worked with: Windows 10/11, macOS, Linux, Microsoft 365, Active Directory, Canvas, TDX, MySQL, and a little HTML, JavaScript, and C++.</p>
+
+  <h2>What I'm up to now</h2>
+  <div class="now">
+    <span class="mono">updated Dec 2026</span>
+    <ul>
+      <li>Studying for CompTIA A+, with Security+ next</li>
+      <li>Applying to IT support and IAM roles around Greenville</li>
+    </ul>
+  </div>
+
+  <h2>Off the clock</h2>
+  <p>I play piano, I like running and pretty much anything outdoors, and I've been getting into photography with a Canon G7 X. Lately I'm also learning content creation.</p>
+
+  <footer>
+    The best way to reach me is email: <a href="mailto:jongshirmar1234@gmail.com">jongshirmar1234@gmail.com</a>. I'm also on <a href="https://www.linkedin.com/in/jongshirmar" target="_blank" rel="noopener">LinkedIn</a>.
+    <span class="mono">Greenville, SC</span>
+  </footer>
+
+</div>
 </body>
 </html>
